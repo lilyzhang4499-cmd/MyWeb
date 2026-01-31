@@ -1,0 +1,15 @@
+{
+  "hash": "76d480ee00211902d9ddfe142ee462d9",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\nlayout: page\ntitle: Resume\nexcerpt: My current Resume\nexecute:\n  freeze: true  \nengine: knitr \nresources:\n  - \"resume.pdf\"\ncv:\n  pdf: \"resume.pdf\"\n---",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

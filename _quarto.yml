@@ -13,6 +13,11 @@ website:
         href: projects/index.qmd
       - text: "CV"
         href: cv/index.qmd
+      - text: "Resume"
+        href: resume/index.qmd
+      - text: "New Blog"
+        href: blog/index.qmd
+      
     
     right:
       - icon: facebook
@@ -21,7 +26,7 @@ website:
         href: https://www.linkedin.com/in/lily-zhang-29b78b257/
       - icon: envelope
         aria-label: email
-        href: "shitao.zhang@case.edu"  
+        href: "mailto: shitao.zhang@case.edu"  
   
   
 
